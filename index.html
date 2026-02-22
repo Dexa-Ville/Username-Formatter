@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Username Formatter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Username Formatter</h1>
+
+      <label class="label" for="nameInput">Enter name</label>
+      <input id="nameInput" type="text" placeholder="e.g. John Doe" />
+
+      <label class="label" for="sep">Choose separator</label>
+      <select id="sep">
+        <option value="_">Underscore (_)</option>
+        <option value=".">Dot (.)</option>
+        <option value="-">Dash (-)</option>
+        <option value="">No separator</option>
+      </select>
+
+      <label class="label-check">
+        <input type="checkbox" id="allowNumbers" checked />
+        Allow numbers
+      </label>
+
+      <p class="label">Formatted username</p>
+      <div class="output" id="output">—</div>
+
+      <button id="copyBtn" disabled>Copy</button>
+      <p class="status" id="status"></p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
